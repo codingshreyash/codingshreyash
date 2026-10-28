@@ -1,6 +1,6 @@
 ## About Me
 
-Hi, I'm Shreyash! I've been writing software professionally since I was **16** — started as the youngest intern Lockheed Martin had ever hired. Since then, I've worked across security, fraud detection, and AI infrastructure at **Coinbase**, **Palantir**, **Vanguard**, and **Lockheed Martin**.
+Hi, I'm Shreyash! I've been writing software professionally since I was **16** - started as the youngest intern Lockheed Martin had ever hired. Since then, I've worked across security, fraud detection, and AI infrastructure at **Coinbase**, **Palantir**, **Vanguard**, and **Lockheed Martin**.
 
 Currently finishing my CS degree at Pitt and looking for **new-grad SWE opportunities** starting as early as **January 2027**.
 
