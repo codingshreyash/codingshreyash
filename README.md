@@ -16,7 +16,7 @@ I'm wrapping up my CS degree at the **University of Pittsburgh** (`Dec 2026`) an
 | **May 2024 – Aug 2024** | **Vanguard** | Software Engineer Intern • Fraud Engineering | Malvern, PA |
 | **Jun 2021 – Aug 2023** | **Lockheed Martin** | Software Engineer Intern • Cyber / Cloud | King of Prussia, PA |
 
-*↳ **University of Pittsburgh** — B.S. in Computer Science (Expected December 2026)*
+*↳ **University of Pittsburgh** - B.S. in Computer Science (Expected December 2026)*
 
 ---
 
