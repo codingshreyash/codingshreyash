@@ -17,16 +17,6 @@ I'm wrapping up my CS degree at the **University of Pittsburgh** (`Dec 2026`) an
 | **Jun 2021 – Aug 2023** | **Lockheed Martin** | Software Engineer Intern • Cyber / Cloud | King of Prussia, PA |
 
 *↳ **University of Pittsburgh** - B.S. in Computer Science (Expected December 2026)*
-
----
-
-### Featured Projects
-
-* **[Bastion](https://github.com/codingshreyash/bastion)** — Portfolio intelligence system featuring lot-level tracking, volatility-adjusted trailing stops, and automated ETF overlap / fee-drag analysis.
-* **[Classhi](https://github.com/codingshreyash/Classhi)** — Kalshi-style prediction markets for CS lectures.
-* **[The Social Space](https://github.com/braynguyen/The-Social-Space)** — A 3D visualization of the TikTok algorithm on the web.
-* **[VR-Hab](https://github.com/krishnakatakota/VR-Hab)** — VR-based rehabilitation for neurological recovery.
-
 ---
 
 ### Tech Stack
