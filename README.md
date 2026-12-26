@@ -1,8 +1,10 @@
 ## Hi, I'm Shreyash 👋
 
-I started writing software professionally at **16** — my first internship was at **Lockheed Martin**, where I ended up being the youngest intern they'd ever hired. Since then, I've worked across security, fraud, and AI infrastructure at **NVIDIA**, **Coinbase**, **Palantir**, **Vanguard**, and **Lockheed Martin**.
+I started writing software professionally at 16. My first internship was at Lockheed Martin, where I ended up being the youngest intern they'd ever hired. Since then I've worked across security, fraud, and AI infrastructure.
 
-I'm wrapping up my CS degree at the **University of Pittsburgh** (`Dec 2026`) and looking for **new-grad SWE roles in SF or NYC** — open to start as early as **January 2027**. Outside of work, I play pickleball, go for hikes, love trying new coffee, and build cool projects.
+I graduated from Pitt with a BS in CS. Outside of work I play pickleball, cook, go for hikes, love trying new coffee, and build cool projects.
+
+Currently interested in mechanistic interpretability, formal verification, LLM sycophancy & robustness, AI security, and autonomous research agents.
 
 ---
 
